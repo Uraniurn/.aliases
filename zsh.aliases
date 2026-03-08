@@ -1,0 +1,5 @@
+alias "l"      = "ls -lah"
+alias "ip c"   = "ip addr show"
+alias "cdDocs" = "cd ~/Documents"
+alias "cdDown" = "cd ~/Downloads"
+alias "sysup"  = "sudo pacman -Syu"`
